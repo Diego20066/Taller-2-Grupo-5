@@ -4,22 +4,22 @@ function planGimmasio(){
     let basico = 10; 
     let  estandar = 15;
     let premium = 20;
-    if(dias>7){
+    if(isNaN(dias) || dias<1 || dias>7){
         alert ("Ingrese un valor valido del 1-7")
     } else{ 
     let plan = prompt("Ingrese el plan de Gimnasio: basico, estandar, premium");
 
     switch  (plan) {
         case "basico" :
-            planBasico = basico * 4
+            let planBasico = basico * 4
             alert("El plan elegido es basico: $" + basico + "\nUsted asistira: " + dias + " dias" + "\nEL costo mensual estimado es de: " + planBasico)
             break;
         case "estandar":
-            planEstandar = estandar * 4
+            let planEstandar = estandar * 4
             alert("El plan elegido es estandar: $" + estandar + "\nUsted asistira: " + dias + " dias" + "\nEL costo mensual estimado es de: " + planEstandar)
             break;
         case "premium" :
-            planPreimun = premium * 4
+            let planPreimun = premium * 4
             alert("El plan elegido es premium: $" + premium + "\nUsted asistira: " + dias + " dias" + "\nEL costo mensual estimado es de: " + planPreimun)
             break;
         default:
